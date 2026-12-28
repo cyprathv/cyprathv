@@ -32,7 +32,6 @@ prathv@ubuntu:~$ cat about_me.yml
 ```yaml
 user: Prathamesh Dhadave (Cyprathv)
 role: Computer Engineering Diploma → Aspiring DevOps & Cloud Engineer
-location: Pune, India 🇮🇳
 environment:
   os: Native Ubuntu Linux (Terminal-first)
   editor: Vim
