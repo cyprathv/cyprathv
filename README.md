@@ -14,7 +14,8 @@
   <img src="https://komarev.com/ghpvc/?username=cyprathv&label=PROFILE+VIEWS&color=6C63FF&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/OS-Native_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Editor-Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
-  <img src="https://img.shields.io/badge/Cloud-AWS_Academy-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Academy" />
+  <img src="https://img.shields.io/badge/Cloud-AWS_Academy-FF9900?style=for-the-badge" alt="AWS Academy" />
+  <img src="https://img.shields.io/badge/Status-Learning_%26_Shipping-FE428E?style=for-the-badge" alt="Status" />
 </p>
 
 <p align="center">
@@ -32,16 +33,32 @@ prathv@ubuntu:~$ cat about_me.yml
 ```yaml
 user: Prathamesh Dhadave (Cyprathv)
 role: Computer Engineering Diploma → Aspiring DevOps & Cloud Engineer
+location: Pune, India 🇮🇳
 environment:
   os: Native Ubuntu Linux (Terminal-first)
   editor: Vim
   shell: Bash
+  compiler: GCC (Native Linux)
 current_focus:
-  - Linux Administration & Shell Scripting
+  - Linux Administration & Self-Healing Shell Scripts
   - Programming in C & Python Automation
-  - AWS Academy Cloud Foundations & Networking
+  - AWS Academy Cloud Foundations (IAM, VPC, EC2, S3)
 philosophy: "Break it, read the logs, fix it, automate it."
 ```
+
+<details>
+  <summary>⚡ <b>Click to inspect my Linux Workstation Tuning (<code>./system_specs.sh</code>)</b></summary>
+  <br>
+
+```bash
+prathv@ubuntu:~$ ./system_specs.sh
+[OK] OS           : Native Ubuntu Linux (No bloat, terminal-first)
+[OK] Memory Tune  : zram compressed swap + earlyoom daemon active
+[OK] Workflow     : Vim + Bash + Git CLI (Zero heavy IDEs)
+[OK] Goal         : Turning constrained hardware into a fast DevOps lab
+```
+
+</details>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FE428E,100:0d1117&height=2" width="100%" />
@@ -58,22 +75,53 @@ philosophy: "Break it, read the logs, fix it, automate it."
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Linux_Admin-Learning-6C63FF?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Shell_Scripting-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Version_Control-Git_%26_GitHub-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next_Up-Docker_%26_Terraform-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:6C63FF,100:0d1117&height=2" width="100%" />
+</p>
+
+<!-- ======================= CURRENTLY BUILDING ======================= -->
+
+## 🚀 Active Labs & What I'm Building
+
+| Focus | Description | Stack |
+| :--- | :--- | :--- |
+| ☁️ **AWS Academy Cloud Foundations** | Completing hands-on cloud labs covering IAM, VPC networking, EC2 compute, S3 storage, and Auto Scaling | `AWS` `IAM` `VPC` `EC2` |
+| 🛡️ **Self-Healing Linux Scripts** | Building lightweight Bash utilities for Ubuntu health checks, log cleanup, and auto-restarting services | `Ubuntu` `Bash` `systemd` `cron` |
+| ⚙️ **Systems Programming in C** | Writing and compiling core C programs natively from Vim and `gcc` in the Linux terminal | `C` `GCC` `Vim` |
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FE428E,100:0d1117&height=2" width="100%" />
 </p>
 
 <!-- ======================= DEVOPS ROADMAP ======================= -->
 
-## 🗺️ Current Mission & Roadmap
+## 🗺️ DevOps & Cloud Roadmap
 
-| Phase | Focus Area | Status |
-| :--- | :--- | :---: |
-| **01. Core OS** | Native Ubuntu, Filesystem, Permissions, `vim`, Git/GitHub | 🟢 In Progress |
-| **02. Scripting & Code** | Programming in C, Bash Automation & Python | 🟢 In Progress |
-| **03. Cloud & Net** | AWS Academy Cloud Foundations, IAM, VPC & EC2 | 🟢 In Progress |
-| **04. DevOps Stack** | Docker, CI/CD Pipelines, Terraform & Kubernetes | ⚪ Up Next |
+| Phase | Focus Area | Progress | Status |
+| :--- | :--- | :--- | :---: |
+| **01. Core OS** | Native Ubuntu, Filesystem, Permissions, `vim`, Git/GitHub | `███████░░░ 70%` | 🟢 Active |
+| **02. Scripting & Code** | Programming in C, Bash Automation & Python | `████░░░░░░ 40%` | 🟢 Active |
+| **03. Cloud & Net** | AWS Cloud Foundations → Cloud Architecting (SAA Track) | `███░░░░░░░ 30%` | 🟢 Active |
+| **04. DevOps Stack** | Docker, GitHub Actions CI/CD, Terraform & Kubernetes | `░░░░░░░░░░ 0%` | ⚪ Up Next |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FE428E,100:0d1117&height=2" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:6C63FF,100:0d1117&height=2" width="100%" />
+</p>
+
+<!-- ======================= GITHUB TROPHIES ======================= -->
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=cyprathv&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+  </a>
 </p>
 
 <!-- ======================= GITHUB ANALYTICS ======================= -->
@@ -94,7 +142,7 @@ philosophy: "Break it, read the logs, fix it, automate it."
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:6C63FF,100:0d1117&height=2" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FE428E,100:0d1117&height=2" width="100%" />
 </p>
 
 <!-- ======================= CONNECT ======================= -->
